@@ -173,8 +173,7 @@ The result is production-quality code with explicit architectural intent, full t
 
 ## License
 
-Private use. Not currently published under an open-source license.
-
+MIT
 ---
 
 **Author:** Shahar Bar-Moshe · [GitHub](https://github.com/ShaharBarMoshe)
